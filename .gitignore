@@ -1,0 +1,12 @@
+.local-data/
+
+.env*
+!.env.example
+.next-build-check/
+node_modules
+
+node_modules/
+.next/
+dist/
+build/
+.env

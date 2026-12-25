@@ -1,0 +1,1 @@
+import {Nav,Footer} from "@/components/site"; export function Page({title,children}:{title:string;children:React.ReactNode}){return <><Nav/><main className="page"><div className="eyebrow">Mokchya Run Club · Kathmandu</div><h1>{title}</h1>{children}</main><Footer/></>}
